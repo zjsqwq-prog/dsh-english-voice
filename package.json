@@ -4,6 +4,14 @@
   "private": true,
   "description": "Local English audio transcription with microphone/file input and context-aware model proofreading.",
   "license": "MIT",
+  "homepage": "https://github.com/zjsqwq-prog/dsh-english-voice#readme",
+  "bugs": {
+    "url": "https://github.com/zjsqwq-prog/dsh-english-voice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zjsqwq-prog/dsh-english-voice.git"
+  },
   "type": "module",
   "exports": {
     ".": "./index.js",

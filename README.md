@@ -1,5 +1,7 @@
 # English Audio to Text
 
+[GitHub repository](https://github.com/zjsqwq-prog/dsh-english-voice)
+
 English-only audio-to-text for the DeepSeek Harness composer, including the DSH
 Desktop window. Local SenseVoice produces the raw transcript, then the current
 Session's model proofreads it into fluent English using the whole passage as
@@ -46,7 +48,13 @@ context.
 
 ## Install
 
-From a DSH checkout or installation with `dsh` on `PATH`:
+Clone the public repository:
+
+```powershell
+git clone https://github.com/zjsqwq-prog/dsh-english-voice.git
+```
+
+From a DSH checkout or installation with `dsh` on `PATH`, install the clone:
 
 ```powershell
 dsh plugin --profile web add "C:/path/to/dsh-english-voice"
@@ -56,8 +64,9 @@ Then add `@local/dsh-english-voice` to `dsh.profile.bundles` in the profile's
 `package.json`. A profile with live patch reload picks it up without restarting
 the Host; reload the page if the microphone button is not visible yet.
 
-When developing from a linked checkout, browser changes reload through the
-client HMR channel. Changes to the Host entry (`index.js`) load after the profile
+When developing from a linked checkout, client changes may reload through the
+client HMR channel; if they do not, reload the page or toggle the bundle in
+**Plugins**. Changes to the Host entry (`index.js`) load after the profile
 recomposes, for example after toggling a plugin in **Plugins**, or after
 restarting the Host; editing the linked Host file alone does not hot-reload it.
 
@@ -113,3 +122,7 @@ of the UI dictionaries.
 | `client.js` | Composer microphone and audio-file UI, WAV capture/decoding, file chunking, context-polish UI, preparation UI, error handling, and caret-safe transcript insertion |
 | `locale/*.json` | Plugin Manager title and description |
 | `icon.svg` | Original microphone + EN icon |
+
+## License
+
+MIT
