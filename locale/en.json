@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "English Audio to Text",
+    "description": "Transcribe English from a microphone or audio file with local SenseVoice, then polish it into fluent text with your current model."
+  }
+}

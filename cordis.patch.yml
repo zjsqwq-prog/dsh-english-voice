@@ -1,0 +1,20 @@
+# English Voice Input bundle layer.
+#
+# The composer control and the audio endpoint live in @local/dsh-english-voice.
+# Recognition is provided by the shipped speech service and local SenseVoice
+# provider, so no Python, compiler, or model conversion is required.
+- insert:
+    - id: english-voice-speech
+      name: '@deepseek-ai/dsh-experimental-speech-to-text'
+      config:
+        defaultProvider: english-sensevoice
+        language: en
+
+    - id: english-voice-sensevoice
+      name: '@deepseek-ai/dsh-experimental-speech-to-text-sensevoice'
+      config:
+        providerId: english-sensevoice
+        dataRoot: !!js dshHomePath('speech-to-text', 'sensevoice')
+
+    - id: english-voice-input
+      name: '@local/dsh-english-voice'
